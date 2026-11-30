@@ -99,6 +99,12 @@ pi.cmd
 
 开发版仅代码开发。需要自备环境。
 
+## 许可证
+
+本仓库源码以 [MIT](LICENSE) 分发。发行版内含的第三方组件（pi、PowerShell、fd、ripgrep、WizTree、LibreHardwareMonitorLib 等）沿用各自许可证，清单见 [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)。
+
+`web/design/fonts/` 下的思源黑体（Source Han Sans CN，Regular / Medium / Bold 三个字重）以 SIL Open Font License 1.1 分发，许可证全文见 [web/design/fonts/OFL.txt](web/design/fonts/OFL.txt)，来源、版本与体积说明见 [web/design/fonts/README.md](web/design/fonts/README.md)。这三个 OTF 合计约 24.2 MB，只服务 Web 设计稿，不进入发行包。
+
 ## 致谢
 
 名称中的 **pilot** 致敬本项目所基于的 [pi coding agent](https://github.com/earendil-works/pi)。感谢这一伟大的开源项目。
