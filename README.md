@@ -1,5 +1,9 @@
 # CST Pilot
 
+## 离线演示
+
+在 Node.js 24 环境中进入 `agent/`，运行 `npm run demo`。终端显示模拟设备的磁盘空间和事件日志，并在当前目录生成 `cst-demo-report.html`。再次导出时可运行 `npm run demo -- 第二次检查.html` 指定新文件名。
+
 > Computer Service Team · Portable Diagnostics Kit
 
 <p align="center">
@@ -98,6 +102,12 @@ pi.cmd
 **首次运行**需在 pi 内执行 `/login` 选择 provider 并填写 API key（凭据写入本机 `agent/home/auth.json`）。
 
 开发版仅代码开发。需要自备环境。
+
+## 许可证
+
+本仓库源码以 [MIT](LICENSE) 分发。发行版内含的第三方组件（pi、PowerShell、fd、ripgrep、WizTree、LibreHardwareMonitorLib 等）沿用各自许可证，清单见 [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)。
+
+`web/design/fonts/` 下的思源黑体（Source Han Sans CN，Regular / Medium / Bold 三个字重）以 SIL Open Font License 1.1 分发，许可证全文见 [web/design/fonts/OFL.txt](web/design/fonts/OFL.txt)，来源、版本与体积说明见 [web/design/fonts/README.md](web/design/fonts/README.md)。这三个 OTF 合计约 24.2 MB，只服务 Web 设计稿，不进入发行包。
 
 ## 致谢
 

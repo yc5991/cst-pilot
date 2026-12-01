@@ -24,5 +24,8 @@ doc/test/testlog/
 # ---- 杂项 ----
 Thumbs.db
 desktop.ini
+.DS_Store
 .state/
 .audit/
+wiztree/tmp/
+agent/home/packages/

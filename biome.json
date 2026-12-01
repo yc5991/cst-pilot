@@ -21,9 +21,10 @@
 		"formatWithErrors": false,
 		"indentStyle": "tab",
 		"indentWidth": 3,
-		"lineWidth": 120
+		"lineWidth": 120,
+		"lineEnding": "lf"
 	},
 	"files": {
-		"includes": ["agent/home/extensions/**/*.ts", "!!**/node_modules"]
+		"includes": ["agent/home/extensions/**/*.ts", "agent/tests/**/*.mts", "!!**/node_modules"]
 	}
 }

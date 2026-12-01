@@ -70,10 +70,6 @@ export function createVolumeIndex() {
 		return identity;
 	}
 
-	/** 规范化路径：大写、无尾分隔符 */
-
-	/** 提取盘符键（如 "C:"）；UNC 路径返回 null（不做索引） */
-
 	/** Publish only a completed scan of the same volume. Replace the scanned subtree atomically. */
 	async function commitIndex(
 		drive: string,
