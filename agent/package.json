@@ -4,6 +4,7 @@
   "description": "CST Pilot: portable diagnostics kit for the Computer Service Team, built on pi coding agent",
   "main": "index.js",
   "scripts": {
+    "demo": "node demo.mts",
     "check": "biome check && tsc --noEmit -p tsconfig.json",
     "format": "biome check --write",
     "typecheck": "tsc --noEmit -p tsconfig.json",

@@ -1,5 +1,9 @@
 # CST Pilot
 
+## 离线演示
+
+在 Node.js 24 环境中进入 `agent/`，运行 `npm run demo`。终端显示模拟设备的磁盘空间和事件日志，并在当前目录生成 `cst-demo-report.html`。再次导出时可运行 `npm run demo -- 第二次检查.html` 指定新文件名。
+
 > Computer Service Team · Portable Diagnostics Kit
 
 <p align="center">
